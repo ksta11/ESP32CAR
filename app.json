@@ -1,9 +1,9 @@
 {
   "expo": {
     "name": "ESP32Car",
-    "slug": "ESP32Car",
+    "slug": "esp32car",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/images/icon.png",
     "scheme": "esp32car",
     "userInterfaceStyle": "automatic",
@@ -19,7 +19,15 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.ksta11.esp32car"
     },
     "web": {
       "output": "static",
@@ -43,6 +51,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "db92757a-07a2-4c81-93ac-3f9ef87ac538"
+      }
+    },
+    "owner": "ksta11"
   }
 }
